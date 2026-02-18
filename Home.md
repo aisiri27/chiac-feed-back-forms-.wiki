@@ -5,7 +5,6 @@ Welcome to the project wiki.
 ## Quick Links
 - [[Project-Overview]]
 - [[Architecture]]
-- [[Role-Responsibilities]]
 - [[Frontend-Setup]]
 - [[Analytics-Dashboard]]
 - [[Authentication-Plan]]
